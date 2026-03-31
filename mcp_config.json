@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "movie-agent": {
+      "command": "python",
+      "args": ["movie_mcp_server_sqlite.py"],
+      "cwd": "c:/Users/moham/.windsurf/AI MOVIE RECOMMDATION  AGENT",
+      "env": {}
+    }
+  }
+}
